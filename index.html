@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Early-career Unity #D VR training simulation using C#</title>
+  <style>
+    body {
+      background-color: #212830;
+      color: rgb(209, 215, 224);
+      font-family: "Segoe UI", Arial, sans-serif;
+      max-width: 1280px;
+      margin: 0 auto;
+      font-size: 16px;
+      line-height: 24px;
+    }
+    h1 {
+      text-align: center;
+      font-size: 32px;
+      line-height: 40px;
+      font-weight: 600;
+    }
+    h2, h3 {
+      border-bottom: 1px solid #3d444db3;
+      padding-bottom: 0.3em;
+      margin-bottom: 1rem;
+      line-height: 1.25;
+      font-weight: 600;
+    }
+    h4 {
+      font-size: 21px;
+      line-height: 25px;
+      font-weight: 600;
+    }
+    .video-wrapper {
+      text-align: center;
+    }
+    video {
+      border-radius: 6px;
+      border: 2px solid #d1d7e0;
+      box-shadow: 0px 0px 10px #1a75ff40;
+      width: 100%;
+      height: auto;
+    }
+    hr {
+      height: .25em;
+      padding: 0;
+      margin: 1.5rem 0;
+      background-color: #3d444d;
+      border: 0;
+    }
+    p {
+      margin-bottom: 1rem;
+    }
+
+  </style>
+</head>
+<body>
+
+  <h1>Early-career Unity #D VR training simulation using C#</h1>
+  <div class="video-wrapper">
+    <video src="demo/VR-Demo.mp4" controls width="800">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+  <div class="learning">
+    <h2>Learnings from Unity 3D VR Training Simulation (Early Career)</h2>
+    <p>
+      This document captures the <strong>key learnings and reflections</strong> from building a <strong>guided VR training simulation</strong> using <strong>Unity 3D and C# scripting</strong> during the early phase of my career.</p>
+
+      <p>The focus of this work was on <strong>user flow, interaction handling, and guided task completion</strong>, rather than deep engine-level optimization.</p>
+
+      <hr/>
+
+      <h3>Technical Learnings</h3>
+
+      <h4>1. Designing a Guided VR User Flow</h4> 
+      <p>Built a <strong> step-by-step interactive training experience</strong><br>
+      User was guided through:</p>
+      <ul>
+        <li>Environment navigation (city → hospital → operation room)</li>
+        <li>Context-aware instructions using <strong>audio prompts</strong></li>
+        <li>Visual cues such as <strong>highlighted objects</strong> and task indicators</li>
+      </ul>
+      <p>Learned the importance of <strong>clear sequencing</strong> in immersive environments</p>
+      <hr/>
+
+      <h4> 2. Event-Driven Interaction Handling</h4> 
+      <p>User actions such as:</p>
+      <ul>
+        <li>Picking up objects</li>
+        <li>Wearing gloves</li>
+        <li>Using equipment</li>
+        <li>Disposing items</li>
+      </ul>
+      <p>Were controlled using <strong>event triggers</strong><br> action advanced the simulation only when the expected interaction occurred</p>
+      <p>This introduced early exposure to <strong>event-driven programming concepts</strong>.</p>
+
+      <hr/>
+
+      <h4> 3. State Management in an Interactive Environment</h4> 
+      <p>The experience depended heavily on <strong>user state</strong>, such as:</p>
+      <ul>
+        <li>Current task</li>
+        <li>Completed steps</li>
+        <li>Allowed interactions at a given time</li>
+      </ul>
+      <p>Task completion was reflected via:</p>
+      <ul>
+        <li>A dynamic task list</li>
+        <li>Visual status changes (e.g., turning green when completed)</li>
+      </ul>
+
+      <p>This reinforced the need for <strong>controlled state transitions</strong> to avoid inconsistent behavior.</p>
+
+      <hr/>
+
+      <h4> 4. Multi-Modal Feedback (Audio, Visual, Video)</h4> 
+      <p>Used a combination of:</p>
+      <ul>   
+        <li>Voice guidance</li>
+        <li>Highlighted objects</li>
+        <li>Instructional videos</li>
+        <li>Progress indicators</li>
+        <li>Status messages</li>
+      </ul>
+      <p>Learned how combining multiple feedback channels improves clarity and reduces confusion for users</p>
+
+      <hr/>
+
+      <h4> 5. Simulator vs Physical VR Controllers</h4> 
+      <p>All interactions were designed to work with <strong>physical VR controllers</strong><br>
+      During development, a <strong>keyboard and mouse simulator</strong> was used</p>
+      <p>Trigger-based interactions mapped to:</p>
+      <ul>
+        <li>Mouse clicks</li>
+        <li>Keyboard inputs</li>
+      </ul>
+      <p>Learned that:</p>
+      <ul>
+        <li>Input abstraction is critical</li>
+        <li>Simulator input does not perfectly replicate physical controller behavior</li>
+      </ul>
+
+      <hr/>
+
+      <h4> 6. Real-Time Progress Visualization</h4> 
+      <p>Implemented visual indicators such as:</p>
+      <ul>
+        <li>Task completion checklist</li>
+        <li>Blood extraction progress graph</li>
+        <li>Instruction/Status messages on screen (e.g. Disinfect the area, Insert needle)</li>
+      </ul>
+      <p>Learned how <strong>real-time feedback</strong> helps users understand ongoing actions in immersive simulations</p>
+
+      <hr/>
+
+      <h4>Process & Career Learnings</h4>
+
+      <h4> 7. Building Complex Behavior Incrementally</h4> 
+      <p>The overall flow was broken into smaller, manageable steps:</p>
+      <ul>
+        <li>Navigation</li>
+        <li>Verification</li>
+        <li>Demonstration</li>
+        <li>Action</li>
+        <li>Validation</li>
+      </ul>
+      <p>This approach helped manage complexity and reduce errors</p>
+
+      <hr/>
+
+      <h4> 8. Early Exposure to Domain-Specific Simulation</h4> 
+      <p>The project simulated a <strong>medical training scenario</strong><br>
+      Learned to translate <strong>real-world procedures</strong> into interactive digital steps<br>
+      Gained appreciation for accuracy, sequencing, and user safety in training simulations</p>
+
+      <hr/>
+
+      <h4> 9. Output-Focused Development (Early Career Context)</h4> 
+      <p>Primary focus was on:</p>
+      <ul>
+        <li>Achieving the correct user flow</li>
+        <li>Ensuring tasks completed in the expected order</li>
+      </ul>
+      <p>Less emphasis on:</p>
+      <ul>
+        <li>Code abstraction</li>
+        <li>Reusability</li>
+      </ul>
+
+      <p>This later motivated a stronger focus on <strong>clean architecture and reusable utilities</strong>.</p>
+
+      <hr/>
+
+      <h3> Reflection</h3>
+
+      <p>Although this project was built early in my career, it:<br>
+      Strengthened my understanding of <strong>event-driven systems</strong><br>
+      Improved my ability to model <strong>real-world workflows</strong><br>
+      Built confidence in designing guided, state-based user experiences</p>
+
+      <p>These learnings continue to influence how I design systems today.</p>
+
+      <hr/>
+
+      <h3>Closing Note</h3>
+
+      <p>This repository exists to document <strong>experience, learning, and growth</strong>.  <br>
+      It is not intended to represent current coding standards, but rather the <strong>foundational thinking</strong> developed early in my career.</p>
+  </div>
+  <p>&nbsp;</p>
+</body>
+</html>
