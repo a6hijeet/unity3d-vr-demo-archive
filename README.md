@@ -49,4 +49,8 @@ Strong foundation that later helped me transition to backend and system-level wo
 
 Demo video: /demo/VR-Demo.mp4
 
+<video src="demo/VR-Demo.mp4" controls width="600">
+  Your browser does not support the video tag.
+</video>
+
 ---
